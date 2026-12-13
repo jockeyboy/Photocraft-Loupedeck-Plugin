@@ -1,0 +1,13 @@
+C:\Users\lwate\PhotocraftPlugin\bin\Debug\bin\PhotocraftPlugin.deps.json
+C:\Users\lwate\PhotocraftPlugin\bin\Debug\bin\PhotocraftPlugin.dll
+C:\Users\lwate\PhotocraftPlugin\bin\Debug\bin\PhotocraftPlugin.pdb
+C:\Users\lwate\PhotocraftPlugin\obj\Debug\PhotocraftPlugin.csproj.AssemblyReference.cache
+C:\Users\lwate\PhotocraftPlugin\obj\Debug\PhotocraftPlugin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lwate\PhotocraftPlugin\obj\Debug\PhotocraftPlugin.AssemblyInfoInputs.cache
+C:\Users\lwate\PhotocraftPlugin\obj\Debug\PhotocraftPlugin.AssemblyInfo.cs
+C:\Users\lwate\PhotocraftPlugin\obj\Debug\PhotocraftPlugin.csproj.CoreCompileInputs.cache
+C:\Users\lwate\PhotocraftPlugin\obj\Debug\PhotocraftPlugin.dll
+C:\Users\lwate\PhotocraftPlugin\obj\Debug\refint\PhotocraftPlugin.dll
+C:\Users\lwate\PhotocraftPlugin\obj\Debug\PhotocraftPlugin.pdb
+C:\Users\lwate\PhotocraftPlugin\obj\Debug\ref\PhotocraftPlugin.dll
+C:\Users\lwate\PhotocraftPlugin\obj\Debug\Photocra.40A51EC7.Up2Date
